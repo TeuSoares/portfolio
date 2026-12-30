@@ -13,8 +13,7 @@ interface NavLink {
 }
 
 interface ProjectItem {
-  title: string;
-  description: string;
+  messageKey: string;
   href: string;
   image?: string;
   icon?: ElementType<{ size?: number; className?: string }>;
@@ -29,7 +28,13 @@ const LINKS: NavLink[] = [
   },
 ];
 
-const PROJECTS: ProjectItem[] = [];
+const PROJECTS: ProjectItem[] = [
+  {
+    messageKey: "lifetar",
+    href: "https://app.lifetar.com/",
+    image: "/img/projects/lifetar_mobile.png",
+  },
+];
 
 export default function LinksPage() {
   const t = useTranslations("LinksPage");
@@ -94,6 +99,7 @@ export default function LinksPage() {
           <div className="grid grid-cols-1 gap-4">
             {PROJECTS.map((project, index) => {
               const Icon = project.icon;
+              const title = t(`projects.${project.messageKey}.title`);
 
               return (
                 <a
@@ -105,14 +111,14 @@ export default function LinksPage() {
                 >
                   <div className="absolute inset-0 bg-linear-to-br from-brand/5 to-transparent opacity-0 group-hover:opacity-100 rounded-3xl transition-opacity" />
                   <div className="relative flex items-center gap-5">
-                    <div className="shrink-0 w-20 h-20 rounded-2xl bg-zinc-950 border border-white/10 flex items-center justify-center overflow-hidden p-2">
+                    <div className="shrink-0 w-20 h-20 rounded-2xl bg-zinc-950 border border-white/10 flex items-center justify-center overflow-hidden">
                       {project.image ? (
                         <Image
                           src={project.image}
-                          alt={project.title}
+                          alt={title}
                           width={80}
                           height={80}
-                          className="object-contain w-full h-full"
+                          className="object-cover w-full h-full"
                         />
                       ) : Icon ? (
                         <Icon size={40} className="text-brand" />
@@ -121,15 +127,15 @@ export default function LinksPage() {
                     <div className="flex-1">
                       <div className="flex justify-between items-start">
                         <h3 className="font-bold text-lg text-white">
-                          {project.title}
+                          {title}
                         </h3>
                         <ArrowUpRight
                           className="text-zinc-600 group-hover:text-brand transition-colors"
                           size={20}
                         />
                       </div>
-                      <p className="text-sm text-white/70 mt-1.5 line-clamp-2 leading-relaxed">
-                        {project.description}
+                      <p className="text-sm text-white/70 mt-1.5 leading-relaxed">
+                        {t(`projects.${project.messageKey}.description`)}
                       </p>
                     </div>
                   </div>

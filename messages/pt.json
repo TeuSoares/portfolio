@@ -82,11 +82,17 @@
   "Projects": {
     "title": "Projetos",
     "subtitle": "Confira alguns dos projetos que já desenvolvi",
+    "featured": "Destaque",
     "buttons": {
+      "site": "Acessar site",
       "video": "Vídeo",
       "repository": "Repositório"
     },
     "items": {
+      "lifetar": {
+        "title": "Lifetar",
+        "description": "Um SaaS de organização e produtividade para planejar a semana, acompanhar hábitos, dividir metas em etapas e manter o foco com Pomodoro."
+      },
       "musicWebsite": {
         "title": "Site de Músicas",
         "description": "Sistema de gerenciamento de músicas, onde o usuário pode gerenciar suas músicas favoritas em apenas um lugar."
@@ -128,6 +134,12 @@
       "portfolio": "Meu Portfólio",
       "newsletter": "Newsletter"
     },
-    "projectsTitle": "Meus Projetos"
+    "projectsTitle": "Meus Projetos",
+    "projects": {
+      "lifetar": {
+        "title": "Lifetar",
+        "description": "SaaS para organizar sua rotina: planeje a semana, acompanhe seus hábitos e avance nas suas metas."
+      }
+    }
   }
 }

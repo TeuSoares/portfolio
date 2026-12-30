@@ -82,11 +82,17 @@
   "Projects": {
     "title": "Projects",
     "subtitle": "Check out some of the projects I've built",
+    "featured": "Featured",
     "buttons": {
+      "site": "Visit site",
       "video": "Video",
       "repository": "Repository"
     },
     "items": {
+      "lifetar": {
+        "title": "Lifetar",
+        "description": "An organization and productivity SaaS to plan your week, track habits, break goals into steps and stay focused with a Pomodoro timer."
+      },
       "musicWebsite": {
         "title": "Music Website",
         "description": "A music management application where users can organize and manage their favorite songs in one place."
@@ -128,6 +134,12 @@
       "portfolio": "My Portfolio",
       "newsletter": "Newsletter"
     },
-    "projectsTitle": "My Projects"
+    "projectsTitle": "My Projects",
+    "projects": {
+      "lifetar": {
+        "title": "Lifetar",
+        "description": "A SaaS to organize your routine: plan your week, track your habits and make progress on your goals."
+      }
+    }
   }
 }
